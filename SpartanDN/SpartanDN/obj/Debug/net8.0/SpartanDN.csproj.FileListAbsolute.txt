@@ -1,0 +1,14 @@
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\bin\Debug\net8.0\SpartanDN.exe
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\bin\Debug\net8.0\SpartanDN.deps.json
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\bin\Debug\net8.0\SpartanDN.runtimeconfig.json
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\bin\Debug\net8.0\SpartanDN.dll
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\bin\Debug\net8.0\SpartanDN.pdb
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\obj\Debug\net8.0\SpartanDN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\obj\Debug\net8.0\SpartanDN.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\obj\Debug\net8.0\SpartanDN.AssemblyInfo.cs
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\obj\Debug\net8.0\SpartanDN.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\obj\Debug\net8.0\SpartanDN.dll
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\obj\Debug\net8.0\refint\SpartanDN.dll
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\obj\Debug\net8.0\SpartanDN.pdb
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\obj\Debug\net8.0\SpartanDN.genruntimeconfig.cache
+C:\Users\PC\source\repos\SpartanDN\SpartanDN\obj\Debug\net8.0\ref\SpartanDN.dll
